@@ -2,7 +2,7 @@ Welcome to the JSCompilator wiki!
 
 **Cahier des charges: Compilateur Javascript**
 
-*Objectifs principaux : *
+*Objectifs principaux :*
 - Reprise du TP4
 - Ajout du if/else
 - Ajout du for
