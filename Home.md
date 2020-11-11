@@ -13,12 +13,8 @@ Welcome to the JSCompilator wiki!
 
 *Objectifs Secondaires :*
 - Ajout des fonctions et du mot clé function
+- Vérifier le nombre d'arguments(analyse semantique)
 - Ajout du mot clé return
 - Ajout du break/continue
 - Ajout des tableaux avec []
-
-*Objectifs facultatifs :*
-- Ajout de la partie objet
-- Ajout des mots clés class, new,delete
-- Ajout de extends/super
 
