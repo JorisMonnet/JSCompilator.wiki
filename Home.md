@@ -1,5 +1,7 @@
 Welcome to the JSCompilator wiki!
 
+Il sera important de faire le plus d'objectifs secondaires possibles 
+
 **Cahier des charges: Compilateur Javascript**
 
 *Objectifs principaux :*
@@ -14,7 +16,7 @@ Welcome to the JSCompilator wiki!
 *Objectifs Secondaires :*
 - Ajout des fonctions et du mot clé function
 - Vérifier le nombre d'arguments(analyse semantique)
-- Ajout du mot clé return
+- Ajout du mot clé return 
 - Ajout du break/continue
 - Ajout des tableaux avec []
 
